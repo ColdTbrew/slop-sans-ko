@@ -128,7 +128,7 @@ python3 -m http.server 8000 --directory dist
 
 ## 크레딧
 
-- 원작 [Slop Sans](https://github.com/context-dot-dev/slopsans) (Context.dev, Michael Ryaboy)에서 영감을 받았습니다. 이 저장소의 코드와 사전은 원작 코드를 옮기지 않고 새로 작성했습니다.
+- OpenType 컬러 폰트 아이디어를 연 [Geist Mono Highlight](https://x.com/shuding/status/2135014212271550877) (Vercel, Shu Ding [`@shuding`](https://x.com/shuding))와 이를 바탕으로 원작 [Slop Sans](https://github.com/context-dot-dev/slopsans) ([데모](https://slopsans.vercel.app/), Context.dev, Michael Ryaboy [`@michael_chomsky`](https://x.com/michael_chomsky))를 만든 작업에서 영감을 받았습니다. 이 저장소의 코드와 사전은 원작 코드를 옮기지 않고 새로 작성했습니다.
 - 글자 모양: [Pretendard](https://github.com/orioncactus/pretendard) v1.3.9, © Kil Hyung-jin, SIL Open Font License 1.1. "Pretendard"는 예약 글꼴 이름이라 이 글꼴은 **Slop Sans KR**라는 이름을 씁니다.
 - 문서 점수 학습·검증 데이터: KatFish, 한국어 사람 글·LLM 글 벤치마크 ([Shinwoo-Park/katfishnet](https://github.com/Shinwoo-Park/katfishnet), ACL 2025). 데이터는 이 저장소에 포함하지 않습니다.
 - 비교 대상: [jiwonMe/slopsans-kr](https://github.com/jiwonMe/slopsans-kr).
