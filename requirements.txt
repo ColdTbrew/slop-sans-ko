@@ -1,0 +1,7 @@
+fontTools[woff]==4.69.1
+brotli==1.2.1
+uharfbuzz==0.57.0
+scikit-learn==1.10.0
+numpy==2.5.5
+playwright==1.66.1
+Pillow==13.0.0

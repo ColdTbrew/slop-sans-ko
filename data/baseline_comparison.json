@@ -1,0 +1,419 @@
+{
+  "ttf": {
+    "ko_positive_sentences": {
+      "baseline": {
+        "n": 37,
+        "underlined_docs": 27,
+        "flagged_chars": 200,
+        "total_chars": 524,
+        "flagged_char_ratio": 0.3817
+      },
+      "ours": {
+        "n": 37,
+        "underlined_docs": 37,
+        "flagged_chars": 300,
+        "total_chars": 524,
+        "flagged_char_ratio": 0.5725
+      }
+    },
+    "katfish_val_ai_docs": {
+      "baseline": {
+        "n": 317,
+        "underlined_docs": 136,
+        "flagged_chars": 1655,
+        "total_chars": 130700,
+        "flagged_char_ratio": 0.0127
+      },
+      "ours": {
+        "n": 317,
+        "underlined_docs": 94,
+        "flagged_chars": 821,
+        "total_chars": 130700,
+        "flagged_char_ratio": 0.0063
+      }
+    },
+    "katfish_val_human_docs": {
+      "baseline": {
+        "n": 97,
+        "underlined_docs": 27,
+        "flagged_chars": 162,
+        "total_chars": 31466,
+        "flagged_char_ratio": 0.0051
+      },
+      "ours": {
+        "n": 97,
+        "underlined_docs": 9,
+        "flagged_chars": 52,
+        "total_chars": 31466,
+        "flagged_char_ratio": 0.0017
+      }
+    },
+    "ko_negative_and_traps": {
+      "baseline": {
+        "n": 23,
+        "underlined_docs": 5,
+        "flagged_chars": 24,
+        "total_chars": 414,
+        "flagged_char_ratio": 0.058
+      },
+      "ours": {
+        "n": 23,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 414,
+        "flagged_char_ratio": 0.0
+      }
+    },
+    "en_positive": {
+      "baseline": {
+        "n": 11,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 234,
+        "flagged_char_ratio": 0.0
+      },
+      "ours": {
+        "n": 11,
+        "underlined_docs": 11,
+        "flagged_chars": 166,
+        "total_chars": 234,
+        "flagged_char_ratio": 0.7094
+      }
+    },
+    "en_negative": {
+      "baseline": {
+        "n": 12,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 191,
+        "flagged_char_ratio": 0.0
+      },
+      "ours": {
+        "n": 12,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 191,
+        "flagged_char_ratio": 0.0
+      }
+    },
+    "mixed": {
+      "baseline": {
+        "n": 4,
+        "underlined_docs": 3,
+        "flagged_chars": 23,
+        "total_chars": 112,
+        "flagged_char_ratio": 0.2054
+      },
+      "ours": {
+        "n": 4,
+        "underlined_docs": 4,
+        "flagged_chars": 58,
+        "total_chars": 112,
+        "flagged_char_ratio": 0.5179
+      }
+    },
+    "baseline_fp_sentences": [
+      "결론적으로말하면 틀렸다.",
+      "궁극적으로는 달라질까?",
+      "다각도로검토했다.",
+      "ᄀ결론적으로 말한다.",
+      "뿐만 아니라면 어떨까?"
+    ],
+    "ours_fp_sentences": [],
+    "baseline_en_fp": [],
+    "ours_en_fp": [],
+    "baseline_missed_ko_positive": [
+      "오늘날 빠르게 변화하는 세상에서 배웁니다.",
+      "종합하자면 모두의 책임입니다.",
+      "필요성이 제기되고 있습니다.",
+      "게임 체인저가 등장했습니다.",
+      "게임체인저를 소개합니다.",
+      "그럼에도 불구하고, 노력해야 합니다.",
+      "도움이 되셨기를 바랍니다.",
+      "궁금한 점이 있으시면 말씀하세요.",
+      "자, 함께 시작해 볼까요?",
+      "더 나은 사회를 위한 노력입니다."
+    ],
+    "ours_missed_ko_positive": [],
+    "kerning": {
+      "AV": {
+        "pretendard": 2506,
+        "baseline": 2644,
+        "ours": 2506,
+        "baseline_err": 138,
+        "ours_err": 0
+      },
+      "To": {
+        "pretendard": 2256,
+        "baseline": 2414,
+        "ours": 2256,
+        "baseline_err": 158,
+        "ours_err": 0
+      },
+      "Wa": {
+        "pretendard": 2867,
+        "baseline": 2970,
+        "ours": 2867,
+        "baseline_err": 103,
+        "ours_err": 0
+      },
+      "VA": {
+        "pretendard": 2517,
+        "baseline": 2644,
+        "ours": 2517,
+        "baseline_err": 127,
+        "ours_err": 0
+      },
+      "Typography": {
+        "pretendard": 10939,
+        "baseline": 11104,
+        "ours": 10939,
+        "baseline_err": 165,
+        "ours_err": 0
+      },
+      "AV To Wa, 한글 Typography": {
+        "pretendard": 24689,
+        "baseline": 25256,
+        "ours": 24689,
+        "baseline_err": 567,
+        "ours_err": 0
+      }
+    }
+  },
+  "woff2": {
+    "ko_positive_sentences": {
+      "baseline": {
+        "n": 37,
+        "underlined_docs": 27,
+        "flagged_chars": 200,
+        "total_chars": 524,
+        "flagged_char_ratio": 0.3817
+      },
+      "ours": {
+        "n": 37,
+        "underlined_docs": 37,
+        "flagged_chars": 300,
+        "total_chars": 524,
+        "flagged_char_ratio": 0.5725
+      }
+    },
+    "katfish_val_ai_docs": {
+      "baseline": {
+        "n": 317,
+        "underlined_docs": 136,
+        "flagged_chars": 1655,
+        "total_chars": 130700,
+        "flagged_char_ratio": 0.0127
+      },
+      "ours": {
+        "n": 317,
+        "underlined_docs": 94,
+        "flagged_chars": 821,
+        "total_chars": 130700,
+        "flagged_char_ratio": 0.0063
+      }
+    },
+    "katfish_val_human_docs": {
+      "baseline": {
+        "n": 97,
+        "underlined_docs": 27,
+        "flagged_chars": 162,
+        "total_chars": 31466,
+        "flagged_char_ratio": 0.0051
+      },
+      "ours": {
+        "n": 97,
+        "underlined_docs": 9,
+        "flagged_chars": 52,
+        "total_chars": 31466,
+        "flagged_char_ratio": 0.0017
+      }
+    },
+    "ko_negative_and_traps": {
+      "baseline": {
+        "n": 23,
+        "underlined_docs": 5,
+        "flagged_chars": 24,
+        "total_chars": 414,
+        "flagged_char_ratio": 0.058
+      },
+      "ours": {
+        "n": 23,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 414,
+        "flagged_char_ratio": 0.0
+      }
+    },
+    "en_positive": {
+      "baseline": {
+        "n": 11,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 234,
+        "flagged_char_ratio": 0.0
+      },
+      "ours": {
+        "n": 11,
+        "underlined_docs": 11,
+        "flagged_chars": 166,
+        "total_chars": 234,
+        "flagged_char_ratio": 0.7094
+      }
+    },
+    "en_negative": {
+      "baseline": {
+        "n": 12,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 191,
+        "flagged_char_ratio": 0.0
+      },
+      "ours": {
+        "n": 12,
+        "underlined_docs": 0,
+        "flagged_chars": 0,
+        "total_chars": 191,
+        "flagged_char_ratio": 0.0
+      }
+    },
+    "mixed": {
+      "baseline": {
+        "n": 4,
+        "underlined_docs": 3,
+        "flagged_chars": 23,
+        "total_chars": 112,
+        "flagged_char_ratio": 0.2054
+      },
+      "ours": {
+        "n": 4,
+        "underlined_docs": 4,
+        "flagged_chars": 58,
+        "total_chars": 112,
+        "flagged_char_ratio": 0.5179
+      }
+    },
+    "baseline_fp_sentences": [
+      "결론적으로말하면 틀렸다.",
+      "궁극적으로는 달라질까?",
+      "다각도로검토했다.",
+      "ᄀ결론적으로 말한다.",
+      "뿐만 아니라면 어떨까?"
+    ],
+    "ours_fp_sentences": [],
+    "baseline_en_fp": [],
+    "ours_en_fp": [],
+    "baseline_missed_ko_positive": [
+      "오늘날 빠르게 변화하는 세상에서 배웁니다.",
+      "종합하자면 모두의 책임입니다.",
+      "필요성이 제기되고 있습니다.",
+      "게임 체인저가 등장했습니다.",
+      "게임체인저를 소개합니다.",
+      "그럼에도 불구하고, 노력해야 합니다.",
+      "도움이 되셨기를 바랍니다.",
+      "궁금한 점이 있으시면 말씀하세요.",
+      "자, 함께 시작해 볼까요?",
+      "더 나은 사회를 위한 노력입니다."
+    ],
+    "ours_missed_ko_positive": [],
+    "kerning": {
+      "AV": {
+        "pretendard": 2506,
+        "baseline": 2644,
+        "ours": 2506,
+        "baseline_err": 138,
+        "ours_err": 0
+      },
+      "To": {
+        "pretendard": 2256,
+        "baseline": 2414,
+        "ours": 2256,
+        "baseline_err": 158,
+        "ours_err": 0
+      },
+      "Wa": {
+        "pretendard": 2867,
+        "baseline": 2970,
+        "ours": 2867,
+        "baseline_err": 103,
+        "ours_err": 0
+      },
+      "VA": {
+        "pretendard": 2517,
+        "baseline": 2644,
+        "ours": 2517,
+        "baseline_err": 127,
+        "ours_err": 0
+      },
+      "Typography": {
+        "pretendard": 10939,
+        "baseline": 11104,
+        "ours": 10939,
+        "baseline_err": 165,
+        "ours_err": 0
+      },
+      "AV To Wa, 한글 Typography": {
+        "pretendard": 24689,
+        "baseline": 25256,
+        "ours": 24689,
+        "baseline_err": 567,
+        "ours_err": 0
+      }
+    }
+  },
+  "ss17": {
+    "validation_docs": 414,
+    "ours_mismatches": 0,
+    "baseline_has_gpos": false,
+    "baseline_has_ss17": false
+  },
+  "specs": {
+    "baseline": {
+      "glyphs": 43224,
+      "ttf_bytes": 5195344,
+      "woff2_bytes": 992896,
+      "tables": [
+        "COLR",
+        "CPAL",
+        "DSIG",
+        "GSUB",
+        "GlyphOrder",
+        "OS/2",
+        "cmap",
+        "glyf",
+        "head",
+        "hhea",
+        "hmtx",
+        "loca",
+        "maxp",
+        "name",
+        "post"
+      ],
+      "flag_glyphs": 14254
+    },
+    "ours": {
+      "glyphs": 44148,
+      "ttf_bytes": 6851408,
+      "woff2_bytes": 1153936,
+      "tables": [
+        "COLR",
+        "CPAL",
+        "GDEF",
+        "GPOS",
+        "GSUB",
+        "GlyphOrder",
+        "OS/2",
+        "cmap",
+        "glyf",
+        "head",
+        "hhea",
+        "hmtx",
+        "loca",
+        "maxp",
+        "name",
+        "post"
+      ],
+      "flag_glyphs": 14716
+    }
+  }
+}

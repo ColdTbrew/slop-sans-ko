@@ -1,0 +1,58 @@
+{
+  "glyph_count": 44148,
+  "original_gsub_lookups": 83,
+  "ttf_bytes": 6851408,
+  "woff2_bytes": 1153936,
+  "table_sizes": {
+    "head": 54,
+    "hhea": 36,
+    "maxp": 32,
+    "OS/2": 96,
+    "hmtx": 176570,
+    "cmap": 26738,
+    "loca": 176596,
+    "glyf": 4892517,
+    "name": 4939,
+    "post": 599781,
+    "COLR": 353124,
+    "CPAL": 18,
+    "GDEF": 3218,
+    "GPOS": 375760,
+    "GSUB": 241660
+  },
+  "layout": {
+    "GSUB": {
+      "lookups": 522,
+      "lookup_types": {
+        "3": 1,
+        "1": 50,
+        "6": 24,
+        "4": 7,
+        "5": 1,
+        "7": 439
+      },
+      "subtables": 2406,
+      "largest_serialized_subtable_bytes": 9368
+    },
+    "GPOS": {
+      "lookups": 147,
+      "lookup_types": {
+        "9": 147
+      },
+      "subtables": 203,
+      "largest_serialized_subtable_bytes": 36598
+    }
+  },
+  "calt": {
+    "phrases": 438,
+    "contextual_lookups": 438,
+    "substitution_lookup": 83
+  },
+  "scorer": {
+    "rules": 7971,
+    "weights": 118,
+    "context_lookups": 3,
+    "batch_size": 900
+  },
+  "descent": 700
+}
